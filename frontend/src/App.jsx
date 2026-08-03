@@ -16,8 +16,8 @@ function App() {
   const [suggestionError, setSuggestionError] = useState(null);
   const dropdownRef = useRef(null);
 
-  const apiBase = '/api';
-
+  const apiBase = 'https://ai-weather-forecasting-w0zh.onrender.com/api';
+  
   const fetchWeather = async (locOrQuery) => {
     setLoading(true);
     setError(null);
